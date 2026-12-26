@@ -1,0 +1,8 @@
+# Interno: ostaje u repou, ne objavljuje se na sajtu
+/v1
+/scrape
+/research
+/kontekst-profil*.json
+/context.md
+/copy-i-struktura.md
+/v2-copy-i-struktura.md
